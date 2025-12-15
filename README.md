@@ -11,7 +11,7 @@ My goal is to build impactful projects and publish high-quality AI research.
 🎓 CSE Student at UIU
 
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=nafizabdullah09&theme=tokyonight&hide_border=true)
+![](https://nirzak-streak-stats.vercel.app/?user=mahadi-493&theme=tokyonight&hide_border=true)<br/>
 
 💠 Followers
 ![GitHub followers](https://img.shields.io/github/followers/nafizabdullah09?style=social)
